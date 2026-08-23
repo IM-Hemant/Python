@@ -1,0 +1,6 @@
+lite.db
+__pychache__/
+*.pyc
+.venv/
+venv/
+.env
